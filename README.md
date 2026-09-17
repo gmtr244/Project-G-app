@@ -4,8 +4,8 @@ Bağımsız oyunları keşfedebileceğin, arkadaşlarınla sohbet edebileceğin 
 
 ## İndir
 
-[⬇️ Project G Setup v4.0.0](https://github.com/gmtr244/Project-G-app/releases/latest)
+[⬇️ Project G Setup v1.0.0](https://github.com/gmtr244/Project-G-app/releases/latest)
 
 ## Web Platform
 
-[pg.projectgamer240.com](https://pg.projectgamer240.com)
+[pg.projectgamers240.com](https://pg.projectgamers240.com)
